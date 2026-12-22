@@ -44,6 +44,6 @@
     "@types/passport": "^1.0.17",
     "prettier": "^3.10.3",
     "tsc-watch": "^7.2.1",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
